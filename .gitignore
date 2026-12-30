@@ -1,0 +1,13 @@
+# Keys
+.env
+
+# Created when the notebook runs
+sales.db
+.gradio/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
